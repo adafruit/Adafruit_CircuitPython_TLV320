@@ -32,10 +32,6 @@ from adafruit_tlv320 import (
     HP_COMMON_1_50V,
     HP_COMMON_1_65V,
     HP_COMMON_1_80V,
-    SPK_GAIN_6DB,
-    SPK_GAIN_12DB,
-    SPK_GAIN_18DB,
-    SPK_GAIN_24DB,
     TLV320DAC3100,
     VOL_INDEPENDENT,
     VOL_LEFT_TO_RIGHT,
@@ -114,7 +110,7 @@ print(f"New speaker volume: {dac.speaker_volume} dB")
 # Set speaker amplifier gain
 print("\nAdjusting speaker gain...")
 print(f"Current speaker gain: {dac.speaker_gain}")
-dac.speaker_gain = SPK_GAIN_12DB  # 12dB amplification
+dac.speaker_gain = 12  # 12dB amplification
 print(f"New speaker gain: {dac.speaker_gain}")
 
 # Mute/unmute the speaker
