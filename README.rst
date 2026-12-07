@@ -91,6 +91,8 @@ Usage Example
 
 .. code-block:: python
 
+	import time
+
 	import audiobusio
 	import audiocore
 	import board
