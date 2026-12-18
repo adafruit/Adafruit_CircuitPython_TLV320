@@ -73,7 +73,10 @@ def init_dac_audio_synth(i2c):
 
 def main():  # noqa: PLR0912, PLR0915, allow long function and long if statement
     # Turn off the default DVI display to free up CPU
-    displayio.release_displays()
+    if sys.implementation.version[0] < 11:
+        displayio.release_displays()
+    elif supervisor.runtime.display:
+        supervisor.runtime.display.deinit()
     gc.collect()
 
     # Set up the audio stuff for a basic synthesizer
